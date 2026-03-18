@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vova</title>
+    <style>
+      body {
+        background: black;
+        min-height: 100dvh;
+      }
+
+      .container {
+        display: flex;
+        justify-items: center;
+        width: 100%;
+      }
+
+      .column {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        gap: 0px;
+        margin-right: -2px;
+
+        .rectangle {
+          width: 100%;
+        }
+
+        &:nth-child(1) {
+          .rectangle {
+            aspect-ratio: 267 / 51;
+          }
+        }
+        &:nth-child(2) {
+          .rectangle {
+            aspect-ratio: 275 / 85.5;
+          }
+        }
+        &:nth-child(3) {
+          .rectangle {
+            aspect-ratio: 276 / 244;
+          }
+        }
+        &:nth-child(4) {
+          .rectangle {
+            aspect-ratio: 276 / 122;
+          }
+        }
+        &:nth-child(6) {
+          .rectangle {
+            aspect-ratio: 276 / 166;
+          }
+        }
+
+        :not(:first-child) {
+          margin-top: -2px;
+        }
+      }
+
+      .img-container {
+        position: relative;
+        display: flex;
+        width: 100%;
+        transition: transform 125ms ease;
+
+        &:hover {
+          transform: scale(1.1);
+        }
+
+        img {
+          width: 100%;
+          display: block;
+        }
+
+        &:hover .img-default {
+          opacity: 0;
+        }
+
+        .img-hover {
+          position: absolute;
+          inset: 0;
+          height: 100%;
+          object-fit: contain;
+          opacity: 0;
+          transition: opacity 0ms 125ms;
+        }
+
+        &:hover .img-hover {
+          opacity: 1;
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container" id="app">
+      <div class="column">
+        <div class="rectangle"></div>
+        <div class="img-container">
+          <img
+            class="img-default"
+            src="/src/assets/mcdonalds.svg"
+            alt="McDonalds"
+          />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/mcdonalds.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+      <div class="column">
+        <div class="rectangle"></div>
+        <div class="img-container">
+          <img class="img-default" src="/src/assets/puma.svg" alt="Puma" />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/puma.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+        <div class="img-container">
+          <img class="img-default" src="/src/assets/swiss.svg" alt="Swiss" />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/swiss.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+      <div class="column">
+        <div class="rectangle"></div>
+        <div class="img-container">
+          <img
+            class="img-default"
+            src="/src/assets/european-bank.svg"
+            alt="European Bank"
+          />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/european-bank.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+        <div class="img-container">
+          <img class="img-default" src="/src/assets/hockey.svg" alt="Hockey" />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/hockey.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+      <div class="column">
+        <div class="rectangle"></div>
+        <div class="img-container">
+          <img class="img-default" src="/src/assets/sony.svg" alt="Sony" />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/sony.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+        <div class="img-container">
+          <img class="img-default" src="/src/assets/chery.svg" alt="Chery" />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/chery.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+      <div class="column">
+        <div class="rectangle"></div>
+        <div class="img-container">
+          <img class="img-default" src="/src/assets/havas.svg" alt="Havas" />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/havas.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+        <div class="img-container">
+          <img class="img-default" src="/src/assets/kfc.svg" alt="KFC" />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/kfc.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+        <div class="img-container">
+          <img class="img-default" src="/src/assets/mit.svg" alt="MIT" />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/mit.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+      <div class="column">
+        <div class="rectangle"></div>
+        <div class="img-container">
+          <img class="img-default" src="/src/assets/moeou.svg" alt="MOEOU" />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/moeou.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+        <div class="img-container">
+          <img class="img-default" src="/src/assets/kse.svg" alt="KSE" />
+          <img
+            class="img-hover"
+            src="/src/assets/hover/kse.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
